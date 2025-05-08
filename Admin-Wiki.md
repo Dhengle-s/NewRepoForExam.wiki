@@ -1,0 +1,7 @@
+# This is admin wiki
+
+- wiki
+- the
+
+1. one
+1. two
